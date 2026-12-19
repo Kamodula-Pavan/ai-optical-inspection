@@ -1,0 +1,143 @@
+{
+  "split": "test.txt",
+  "image_pairs": 500,
+  "config": {
+    "tol": 2,
+    "min_area": 40,
+    "group": 6,
+    "ctx": 12,
+    "pad": 10,
+    "copper_thresh": 128,
+    "align": true
+  },
+  "localisation": {
+    "precision": 0.9034,
+    "recall": 0.9564,
+    "f_score": 0.9291
+  },
+  "detection_with_class": {
+    "precision": 0.8174,
+    "recall": 0.8653,
+    "f_score": 0.8407
+  },
+  "per_class": {
+    "open": {
+      "precision": 0.6975,
+      "recall": 0.8816,
+      "f_score": 0.7788
+    },
+    "short": {
+      "precision": 0.9528,
+      "recall": 0.887,
+      "f_score": 0.9187
+    },
+    "mousebite": {
+      "precision": 0.7018,
+      "recall": 0.5461,
+      "f_score": 0.6142
+    },
+    "spur": {
+      "precision": 0.7681,
+      "recall": 0.9669,
+      "f_score": 0.8561
+    },
+    "copper": {
+      "precision": 0.9542,
+      "recall": 0.9871,
+      "f_score": 0.9703
+    },
+    "pin-hole": {
+      "precision": 0.9303,
+      "recall": 0.9936,
+      "f_score": 0.9609
+    }
+  },
+  "confusion": [
+    [
+      581,
+      0,
+      12,
+      0,
+      0,
+      7,
+      59
+    ],
+    [
+      0,
+      424,
+      0,
+      14,
+      1,
+      0,
+      39
+    ],
+    [
+      222,
+      0,
+      320,
+      0,
+      0,
+      19,
+      25
+    ],
+    [
+      0,
+      6,
+      0,
+      466,
+      0,
+      0,
+      11
+    ],
+    [
+      0,
+      0,
+      0,
+      6,
+      458,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      466,
+      3
+    ],
+    [
+      30,
+      15,
+      123,
+      122,
+      21,
+      10,
+      0
+    ]
+  ],
+  "latency_ms": {
+    "median": 27.3,
+    "p95": 40.4,
+    "note": "single CPU thread, 640x640, incl. alignment"
+  },
+  "ablation_alignment": {
+    "extra_shift_0px": {
+      "aligned": 0.9291,
+      "not_aligned": 0.8997
+    },
+    "extra_shift_2px": {
+      "aligned": 0.9111,
+      "not_aligned": 0.5403
+    },
+    "extra_shift_4px": {
+      "aligned": 0.8759,
+      "not_aligned": 0.1416
+    },
+    "extra_shift_6px": {
+      "aligned": 0.8029,
+      "not_aligned": 0.1049
+    }
+  }
+}
